@@ -1,3 +1,5 @@
-Welcome to the DLARG wiki!
+Welcome to the DLARG wiki! 
 
-This year's themed is Attention 
+DLARG = Deep Learning Architectures Reading Group.
+
+This year's theme is Attention for natural language understanding. 
